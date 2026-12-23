@@ -49,15 +49,13 @@ Designed for **Pro Cycling Manager 2026**, with an architecture intended to supp
 
 ## Screenshots
 
-Real screenshots of **PCM Editor Pro** and the **NITOKIN launcher** will be added here before the public release.
-
-| Main dashboard | DBase Pro |
+| Main screen | DBase Pro |
 |:--:|:--:|
-| *Screenshot coming soon* | *Screenshot coming soon* |
-| Rider & team profiles | Launcher |
-| *Screenshot coming soon* | *Screenshot coming soon* |
+| ![Main screen](screenshots/01-dashboard.webp) | ![DBase Pro](screenshots/02-dbase.webp) |
 
-> Recommended screenshot files: `assets/screenshots/dashboard.webp`, `dbase.webp`, `rider.webp`, `team.webp`, `launcher.webp`. These are placeholders, not files currently present in this repository.
+| Rider profile | Team profile |
+|:--:|:--:|
+| ![Rider profile](screenshots/03-rider-profile.webp) | ![Team profile](screenshots/04-team-profile.webp) |
 
 ## Installation
 
