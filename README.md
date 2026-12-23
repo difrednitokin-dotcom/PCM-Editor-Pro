@@ -60,9 +60,9 @@ Designed for **Pro Cycling Manager 2026**, with an architecture intended to supp
 ## Installation
 
 1. Open **[Releases](https://github.com/difrednitokin-dotcom/PCM-Editor-Pro/releases)**.
-2. Download `PCM_Editor_Pro_Setup.exe` when the first release is published.
-3. Run the installer and follow the setup wizard.
-4. Launch **PCM Editor Pro** and select a supported PCM26 database or career save.
+2. Download `PCMEditorPro.exe` from the published **v1.0** release.
+3. Run `PCMEditorPro.exe` on Windows. This release provides an executable, **not a setup installer**.
+4. Select a supported PCM26 database or career save.
 5. **Back up your save** before making changes.
 
 ### Requirements
